@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # The Social Cost of Greenhouse Gases
 This repo provides replication instructions for estimating the social cost of greenhouse gases (SC-GHGs) as outlined in the "Report on the Social Cost of Greenhouse Gases: Estimates Incorporating Recent Scientific Advances" developed by the U.S. Environmental Protection Agency (EPA). For more information about the report and peer review process, see [EPA's SC-GHG website](https://www.epa.gov/environmental-economics/scghg). 
 
